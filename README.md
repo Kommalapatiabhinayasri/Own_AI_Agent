@@ -1,0 +1,23 @@
+# Own_AI_Agent
+Technologies used : python , browser-user , playwright , web-ui
+
+Github links :
+Browser-use : https://github.com/browser-use/browser-use
+Browser-use/web-ui : https://github.com/browser-use/web-ui
+python : python.org
+
+Steps :
+1. pip3 install browser-use
+2. playwright install
+3. Create a folder named ai-agent 
+4. Go inside the ai-agent folder - cd desktop and go to cd ai-agent
+5. Git clone https://github.com/browser-use/web-ui.git​
+6. Go to cd web-ui and install uv - curl -LsSf https://astral.sh/uv/install.sh
+7. Clear the command terminal and open again until web-ui folder
+8. Creates an environment - uv venv --python 3.11
+9. Activate the env - source .venv/bin/activate
+10. uv pip install -r requirements.txt
+11.  python webui.py --ip 127.0.0.1 --port 7788
+12. You will get the ip and copy and paste the ip
+13. Go to google studio and get the gemini api and paste in the browser-ui
+14.Run Agent
